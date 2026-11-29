@@ -63,5 +63,26 @@
         "socials": {
             "discord": "https://discord.gg/Nz8x6VFvXv"
         }
+    },
+    "appearance": {
+      "default": "dark"
+    },
+    "background": {
+      "decoration": "gradient"
+    },
+    "thumbnails": {
+      "preset": "headline"
+    },
+    "fonts": {
+      "family": "Space Grotesk"
+    },
+    "contextual": {
+      "options": [
+        "vscode",
+        "add-mcp",
+        "mcp",
+        "download-spec"
+      ],
+      "display": "header"
     }
 }
