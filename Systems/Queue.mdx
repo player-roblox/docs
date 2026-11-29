@@ -65,12 +65,13 @@ After creating your queue, you can adjust the customization values by using the 
 
 ### UI
 
-The UI elements are located under the GUI 'Queue". You can customize how the GUI `Queue` looks as much as you'd like. Some properties should not be edited to keep the queue system working.
+The UI elements are located under the GUI 'Queue'. You can customize how the GUI `Queue` looks as much as you'd like. Some properties should not be edited to keep the queue system working.
 
 <Accordion title="Do not change:" defaultOpen icon="x" iconType="solid">
   - The parent of UI elements. Make sure the GUI titled "Queue" is always in StarterGui
   - The name of UI elements
-  - Any scripts
+  - `Queue.ResetOnSpawn` must be `false` or players may get stuck
+  -  Any scripts
   - Whether the UI is enabled
 </Accordion>
 
@@ -196,8 +197,7 @@ queueModule.Setup(queue, start, front, customization)
 
 ### Returns
 
-<Card title="Does not return anything." icon="x" iconType="regular" color="#f90404">
-  
+<Card title="Does not return anything." color="#f90404" icon="x" iconType="regular">
 </Card>
 
 ## getQueueAndPosition()
@@ -245,8 +245,7 @@ Joins the queue, displays the queue gui, and moves the player behind the last pl
 
 ### Returns
 
-<Card title="Does not return anything." icon="x" iconType="regular" color="#f90404">
-  
+<Card title="Does not return anything." color="#f90404" icon="x" iconType="regular">
 </Card>
 
 ```lua
@@ -273,8 +272,7 @@ Leaves the queue, hides the queue gui, and teleports the player to the leave par
 
 ### Returns
 
-<Card title="Does not return anything." icon="x" iconType="regular" color="#f90404">
-  
+<Card title="Does not return anything." color="#f90404" icon="x" iconType="regular">
 </Card>
 
 ```lua
@@ -321,8 +319,7 @@ queueModule.setCustomization(queuename, customization)
 
 ### Returns
 
-<Card title="Does not return anything." icon="x" iconType="regular" color="#f90404">
-  
+<Card title="Does not return anything." color="#f90404" icon="x" iconType="regular">
 </Card>
 
 # Events
